@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/Isha-0912/leetcode-solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Isha-0912/leetcode-solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3360-stone-removal-game](https://github.com/Isha-0912/leetcode-solutions/tree/master/3360-stone-removal-game) |
 ## Backtracking
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/Isha-0912/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1357-apply-discount-every-n-orders](https://github.com/Isha-0912/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/Isha-0912/leetcode-solutions/tree/master/1381-design-a-stack-with-increment-operation) |
+| [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/Isha-0912/leetcode-solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Isha-0912/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Isha-0912/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Matrix
@@ -448,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Isha-0912/leetcode-solutions/tree/master/0292-nim-game) |
+| [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/Isha-0912/leetcode-solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 ## Minimax
 |  |
 | ------- |
