@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/Isha-0912/leetcode-solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Isha-0912/leetcode-solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3360-stone-removal-game](https://github.com/Isha-0912/leetcode-solutions/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/Isha-0912/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Isha-0912/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1357-apply-discount-every-n-orders](https://github.com/Isha-0912/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Isha-0912/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Isha-0912/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/Isha-0912/leetcode-solutions/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Isha-0912/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Isha-0912/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/Isha-0912/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -359,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/Isha-0912/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0976-largest-perimeter-triangle](https://github.com/Isha-0912/leetcode-solutions/tree/master/0976-largest-perimeter-triangle) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Isha-0912/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Isha-0912/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
