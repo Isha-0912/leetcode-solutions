@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/Isha-0912/leetcode-solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Isha-0912/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Isha-0912/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/Isha-0912/leetcode-solutions/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3842-toggle-light-bulbs](https://github.com/Isha-0912/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Isha-0912/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Isha-0912/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Isha-0912/leetcode-solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/Isha-0912/leetcode-solutions/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 ## Linked List
 |  |
 | ------- |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Isha-0912/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Isha-0912/leetcode-solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Isha-0912/leetcode-solutions/tree/master/2487-remove-nodes-from-linked-list) |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/Isha-0912/leetcode-solutions/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 ## Trie
 |  |
 | ------- |
@@ -504,4 +507,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Isha-0912/leetcode-solutions/tree/master/0169-majority-element) |
+## Enumeration
+|  |
+| ------- |
+| [3566-partition-array-into-two-equal-product-subsets](https://github.com/Isha-0912/leetcode-solutions/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 <!---LeetCode Topics End-->
